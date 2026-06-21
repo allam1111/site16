@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARIS ATELIER — Parisian Chic Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Petal Fall Canvas -->
+    <canvas id="petalCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">PARIS <span>ATELIER</span></a>
+            <ul class="nav-links">
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Boutique</a></li>
+                <li><a href="#about">Notre Histoire</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/6567602/6567602-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="eiffel-line-draw">
+                <svg viewBox="0 0 120 200" class="eiffel-svg">
+                    <path class="eiffel-path" d="M60 10 L60 30 M40 50 L60 30 L80 50 M35 80 L45 50 M85 80 L75 50 M30 130 L35 80 M90 130 L85 80 M25 180 L30 130 M95 180 L90 130 M20 195 L25 180 M100 195 L95 180 M40 80 L80 80 M38 130 L82 130" fill="none" stroke="#E8B4B8" stroke-width="1.5"/>
+                </svg>
+            </div>
+            <p class="hero-subtitle romantic-fade">— Depuis Paris —</p>
+            <h1 class="hero-title romantic-fade">L'Élégance<br><em>Parisienne</em></h1>
+            <p class="hero-desc romantic-fade">Curated collections inspired by the timeless allure of Parisian style</p>
+            <a href="#products" class="hero-btn romantic-fade">Découvrir la Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">La Boutique</p>
+                <h2 class="section-title">Nos Pièces Favorites</h2>
+                <div class="title-ornament"><span></span><span></span><span></span></div>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Nouveau</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Robe Parisienne</h3>
+                        <p class="product-price">€189.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                            <button class="color-dot" style="background:#333333" data-color="Charcoal" title="Charcoal"></button>
+                            <button class="color-dot" style="background:#F5E6CC" data-color="Cream" title="Cream"></button>
+                            <button class="color-dot" style="background:#FFFBF5" data-color="Blanc" title="Blanc"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Best-Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blazer Étoile</h3>
+                        <p class="product-price">€245.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#333333" data-color="Charcoal" title="Charcoal"></button>
+                            <button class="color-dot" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                            <button class="color-dot" style="background:#6B4A4A" data-color="Bordeaux" title="Bordeaux"></button>
+                            <button class="color-dot" style="background:#F5E6CC" data-color="Cream" title="Cream"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Jupe Montmartre</h3>
+                        <p class="product-price">€135.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#F5E6CC" data-color="Cream" title="Cream"></button>
+                            <button class="color-dot" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                            <button class="color-dot" style="background:#333333" data-color="Charcoal" title="Charcoal"></button>
+                            <button class="color-dot" style="background:#D4A574" data-color="Caramel" title="Caramel"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chemisier Seine</h3>
+                        <p class="product-price">€115.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#FFFBF5" data-color="Blanc" title="Blanc"></button>
+                            <button class="color-dot" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                            <button class="color-dot" style="background:#C9ADA7" data-color="Dusty Rose" title="Dusty Rose"></button>
+                            <button class="color-dot" style="background:#333333" data-color="Charcoal" title="Charcoal"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Exclusif</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Manteau Rivoli</h3>
+                        <p class="product-price">€395.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#6B4A4A" data-color="Bordeaux" title="Bordeaux"></button>
+                            <button class="color-dot" style="background:#333333" data-color="Charcoal" title="Charcoal"></button>
+                            <button class="color-dot" style="background:#F5E6CC" data-color="Cream" title="Cream"></button>
+                            <button class="color-dot" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-reveal>
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Écharpe Tuileries</h3>
+                        <p class="product-price">€89.00</p>
+                        <div class="color-selector">
+                            <button class="color-dot active" style="background:#E8B4B8" data-color="Parisian Pink" title="Parisian Pink"></button>
+                            <button class="color-dot" style="background:#F5E6CC" data-color="Cream" title="Cream"></button>
+                            <button class="color-dot" style="background:#FFFBF5" data-color="Blanc" title="Blanc"></button>
+                            <button class="color-dot" style="background:#C9ADA7" data-color="Dusty Rose" title="Dusty Rose"></button>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Ajouter au Panier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>PARIS ATELIER</h4>
+                    <p>Depuis 2024, nous créons des pièces intemporelles inspirées par l'élégance parisienne.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Boutique</a></li>
+                        <li><a href="#">Notre Histoire</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Service Client</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">Guide des Tailles</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Nous Suivre</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Paris Atelier. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
